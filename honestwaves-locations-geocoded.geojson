@@ -1,0 +1,826 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nyc-gramercy-ale-house",
+        "name": "Gramercy Ale House",
+        "address": "272 3rd Ave, New York, NY 10010, USA",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10010",
+        "country": "US",
+        "category": "Bar",
+        "publish": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.98408,
+          40.737945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nyc-gmt-tavern",
+        "name": "GMT Tavern",
+        "address": "142 Bleecker St, New York, NY 10012, USA",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10012",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "142 Bleecker Street, New York, New York 10012, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.999182,
+          40.728069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nyc-hustler-club",
+        "name": "Hustler Club",
+        "address": "641 W 51st St, New York, NY 10019, USA",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10019",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "641 West 51st Street, New York, New York 10019, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.99595,
+          40.767361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nyc-spearmint-rhino",
+        "name": "Spearmint Rhino",
+        "address": "622 W 47th St, New York, NY 10036, USA",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10036",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "622 West 47th Street, New York, New York 10036, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.997336,
+          40.764365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nyc-honw161760064007",
+        "name": "HONW161760064007",
+        "address": "727 7th Ave, New York, NY 10019, USA",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10019",
+        "country": "US",
+        "category": "Unknown",
+        "publish": true,
+        "internalCode": true,
+        "geocoded_place_name": "727 7th Avenue, New York, New York 10019, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.983731,
+          40.760022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "buffalo-sahara-hookah",
+        "name": "Sahara Hookah",
+        "address": "1177 Hertel Avenue, Buffalo, NY, USA",
+        "city": "Buffalo",
+        "state": "NY",
+        "postalCode": "",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "1177 Hertel Avenue, Buffalo, New York 14216, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.864599,
+          42.947592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "brooklyn-center-heritage-2",
+        "name": "Heritage Center 2",
+        "address": "6155 Earle Brown Dr, Brooklyn Center, MN 55430, USA",
+        "city": "Brooklyn Center",
+        "state": "MN",
+        "postalCode": "55430",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "6155 Earle Brown Drive, Brooklyn Center, Minnesota 55430, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.302906,
+          45.067336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "brooklyn-center-heritage-4",
+        "name": "Heritage Center 4",
+        "address": "6155 Earle Brown Dr, Brooklyn Center, MN 55430, USA",
+        "city": "Brooklyn Center",
+        "state": "MN",
+        "postalCode": "55430",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "6155 Earle Brown Drive, Brooklyn Center, Minnesota 55430, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.302906,
+          45.067336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "brooklyn-center-heritage-5",
+        "name": "Heritage Center 5",
+        "address": "6155 Earle Brown Dr, Brooklyn Center, MN 55430, USA",
+        "city": "Brooklyn Center",
+        "state": "MN",
+        "postalCode": "55430",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "6155 Earle Brown Drive, Brooklyn Center, Minnesota 55430, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.302906,
+          45.067336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "minneapolis-heritage-3",
+        "name": "Heritage Center 3",
+        "address": "830 Hennepin Ave, Minneapolis, MN 55403, USA",
+        "city": "Minneapolis",
+        "state": "MN",
+        "postalCode": "55403",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "830 Hennepin Avenue, Minneapolis, Minnesota 55403, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.277092,
+          44.976809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "east-st-paul-honp241769161205-06",
+        "name": "HONP241769161205-06",
+        "address": "836 Wheelock Parkway, East St. Paul, MN 55106, USA",
+        "city": "East St. Paul",
+        "state": "MN",
+        "postalCode": "55106",
+        "country": "US",
+        "category": "Unknown",
+        "publish": true,
+        "internalCode": true,
+        "geocoded_place_name": "836 Wheelock Parkway East, Saint Paul, Minnesota 55106, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.06532,
+          44.984555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "southington-cadillac-ranch",
+        "name": "Cadillac Ranch",
+        "address": "45 Jude Ln, Southington, CT 06489, USA",
+        "city": "Southington",
+        "state": "CT",
+        "postalCode": "06489",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "45 Jude Lane, Southington, Connecticut 06489, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.900457,
+          41.606976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "columbus-schottenstein-231",
+        "name": "Schottenstein Center 231",
+        "address": "Schottenstein Center, Borror Drive, Columbus, OH, USA",
+        "city": "Columbus",
+        "state": "OH",
+        "postalCode": "",
+        "country": "US",
+        "category": "Arena",
+        "publish": true,
+        "geocoded_place_name": "Borror Drive, Columbus, Ohio 43210, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.02631,
+          40.008665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "columbus-schottenstein-331",
+        "name": "Schottenstein Center 331",
+        "address": "Schottenstein Center, Borror Drive, Columbus, OH, USA",
+        "city": "Columbus",
+        "state": "OH",
+        "postalCode": "",
+        "country": "US",
+        "category": "Arena",
+        "publish": true,
+        "geocoded_place_name": "Borror Drive, Columbus, Ohio 43210, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.02631,
+          40.008665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "springfield-oefg-eplex",
+        "name": "OEFG Eplex",
+        "address": "1009 W Smith St, Springfield, MO 65803, USA",
+        "city": "Springfield",
+        "state": "MO",
+        "postalCode": "65803",
+        "country": "US",
+        "category": "Company",
+        "publish": true,
+        "geocoded_place_name": "1009 West Smith Street, Springfield, Missouri 65803, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.302054,
+          37.25577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "atlanta-felixs",
+        "name": "Felix’s",
+        "address": "1510 Piedmont Ave NE, Atlanta, GA 30324, USA",
+        "city": "Atlanta",
+        "state": "GA",
+        "postalCode": "30324",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "1510 Piedmont Avenue Northeast, Atlanta, Georgia 30324, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3709,
+          33.79658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "atlanta-oscars",
+        "name": "Oscars",
+        "address": "1510 Piedmont Ave NE UNIT C, Atlanta, GA 30309, USA",
+        "city": "Atlanta",
+        "state": "GA",
+        "postalCode": "30309",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "1510 Piedmont Avenue Northeast, Atlanta, Georgia 30324, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3709,
+          33.79658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "atlanta-the-independent",
+        "name": "The Independent",
+        "address": "931 Monroe Dr NE suite c-205, Atlanta, GA 30308, USA",
+        "city": "Atlanta",
+        "state": "GA",
+        "postalCode": "30308",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "931 Monroe Drive Northeast, Atlanta, Georgia 30308, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.367821,
+          33.779738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "atlanta-pour-taproom-beltline",
+        "name": "Pour Taproom - Beltline",
+        "address": "661 Auburn Ave NE, Atlanta, GA 30312, USA",
+        "city": "Atlanta",
+        "state": "GA",
+        "postalCode": "30312",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "661 Auburn Avenue Northeast, Atlanta, Georgia 30312, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.365532,
+          33.755927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "denver-tight-end",
+        "name": "Tight End",
+        "address": "1501 E Colfax Ave, Denver, CO 80218, United States",
+        "city": "Denver",
+        "state": "CO",
+        "postalCode": "80218",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "1501 East Colfax Avenue, Denver, Colorado 80218, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.969505,
+          39.740188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "denver-demo-machine",
+        "name": "Demo Machine",
+        "address": "1501 E Colfax Ave, Denver, CO 80218, United States",
+        "city": "Denver",
+        "state": "CO",
+        "postalCode": "80218",
+        "country": "US",
+        "category": "Internal",
+        "publish": false,
+        "internalCode": true
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "denver-x-bar",
+        "name": "X Bar",
+        "address": "629 E Colfax Ave, Denver, CO 80203, United States",
+        "city": "Denver",
+        "state": "CO",
+        "postalCode": "80203",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "629 East Colfax Avenue, Denver, Colorado 80203, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.979047,
+          39.740245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "denver-bar-nun",
+        "name": "Bar Nun",
+        "address": "1225 Logan St, Denver, CO 80203, US",
+        "city": "Denver",
+        "state": "CO",
+        "postalCode": "80203",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "1225 Logan Street, Denver, Colorado 80203, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.982657,
+          39.735575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dallas-onsightcharging",
+        "name": "OnSightCharging",
+        "address": "3072 SMU Boulevard, Dallas, TX, USA",
+        "city": "Dallas",
+        "state": "TX",
+        "postalCode": "",
+        "country": "US",
+        "category": "Company",
+        "publish": true,
+        "geocoded_place_name": "3072 Smu Boulevard, Dallas, Texas 75205, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.780698,
+          32.842243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "houston-lmb-varsity",
+        "name": "LMB @ Varsity",
+        "address": "611 Hyde Park Boulevard, Houston, TX, USA",
+        "city": "Houston",
+        "state": "TX",
+        "postalCode": "",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "611 Hyde Park Boulevard, Houston, Texas 77006, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.388704,
+          29.747245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "roy-arise-dance",
+        "name": "Arise Dance",
+        "address": "2150 W 4800 S, Roy, UT 84067, USA",
+        "city": "Roy",
+        "state": "UT",
+        "postalCode": "84067",
+        "country": "US",
+        "category": "Company",
+        "publish": true,
+        "geocoded_place_name": "2150 4800 South, Roy, Utah 84067, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.032758,
+          41.177137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-habis-shop",
+        "name": "Habis Shop",
+        "address": "2750 Raymond Ave #2, Signal Hill, CA 90755, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "90755",
+        "country": "US",
+        "category": "Company",
+        "publish": true,
+        "geocoded_place_name": "2750 Raymond Avenue, Signal Hill, California 90755, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163805,
+          33.807027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-mccoys",
+        "name": "Mccoy’s",
+        "address": "2750 Raymond Ave #2, Signal Hill, CA 90755, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "90755",
+        "country": "US",
+        "category": "Bar",
+        "publish": true,
+        "geocoded_place_name": "2750 Raymond Avenue, Signal Hill, California 90755, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163805,
+          33.807027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-sweet",
+        "name": "Sweet",
+        "address": "2750 Raymond Ave, Signal Hill, CA, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "",
+        "country": "US",
+        "category": "Company",
+        "publish": true,
+        "geocoded_place_name": "2750 Raymond Avenue, Signal Hill, California 90755, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163805,
+          33.807027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-honestwaves-booth-2625",
+        "name": "HonestWaves Booth 2625",
+        "address": "2750 Raymond Avenue, Signal Hill, CA, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "",
+        "country": "US",
+        "category": "Internal",
+        "publish": false,
+        "internalCode": true
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-eloso",
+        "name": "Eloso",
+        "address": "2750 Raymond Ave, Signal Hill, CA, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "",
+        "country": "US",
+        "category": "Company",
+        "publish": true,
+        "geocoded_place_name": "2750 Raymond Avenue, Signal Hill, California 90755, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163805,
+          33.807027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "newport-beach-ninis-power",
+        "name": "Ninis Power",
+        "address": "260 Newport Center Dr, Newport Beach, CA 92660, USA",
+        "city": "Newport Beach",
+        "state": "CA",
+        "postalCode": "92660",
+        "country": "US",
+        "category": "Company",
+        "publish": true,
+        "geocoded_place_name": "260 Newport Center Drive East, Newport Beach, California 92660, United States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.873209,
+          33.610916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-honw161756189500",
+        "name": "HONW161756189500",
+        "address": "2750 Raymond Ave, Signal Hill, CA 90755, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "90755",
+        "country": "US",
+        "category": "Internal",
+        "publish": false,
+        "internalCode": true
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-honw161756189502",
+        "name": "HONW161756189502",
+        "address": "2750 Raymond Ave, Signal Hill, CA 90755, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "90755",
+        "country": "US",
+        "category": "Internal",
+        "publish": false,
+        "internalCode": true
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-honw161756189504",
+        "name": "HONW161756189504",
+        "address": "2750 Raymond Ave, Signal Hill, CA 90755, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "90755",
+        "country": "US",
+        "category": "Internal",
+        "publish": false,
+        "internalCode": true
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-honw161756189506",
+        "name": "HONW161756189506",
+        "address": "2750 Raymond Ave, Signal Hill, CA 90755, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "90755",
+        "country": "US",
+        "category": "Internal",
+        "publish": false,
+        "internalCode": true
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-honw161756446000",
+        "name": "HONW161756446000",
+        "address": "2750 Raymond Ave, Signal Hill, CA 90755, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "90755",
+        "country": "US",
+        "category": "Internal",
+        "publish": false,
+        "internalCode": true
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-honp161767953000",
+        "name": "HONP161767953000",
+        "address": "2750 Raymond Ave, Signal Hill, CA 90755, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "90755",
+        "country": "US",
+        "category": "Internal",
+        "publish": false,
+        "internalCode": true
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-honp161767953100",
+        "name": "HONP161767953100",
+        "address": "2750 Raymond Ave, Signal Hill, CA 90755, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "90755",
+        "country": "US",
+        "category": "Internal",
+        "publish": false,
+        "internalCode": true
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "signal-hill-honp161767953200-03",
+        "name": "HONP161767953200-03",
+        "address": "2750 Raymond Ave, Signal Hill, CA 90755, USA",
+        "city": "Signal Hill",
+        "state": "CA",
+        "postalCode": "90755",
+        "country": "US",
+        "category": "Internal",
+        "publish": false,
+        "internalCode": true
+      },
+      "geometry": null
+    }
+  ]
+}
